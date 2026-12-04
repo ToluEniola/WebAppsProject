@@ -1,3 +1,4 @@
+import Nav from './components/Nav';
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
